@@ -91,7 +91,7 @@ pythonCyberSec30days/
 ## 🚀 Getting started
 
 ### Prerequisites
-- Python 3.8+
+- Python 3.13+
 - `pip` and (recommended) a virtual environment
 - A safe test environment — a VM (VirtualBox/VMware) or a local sandbox
 
@@ -99,8 +99,8 @@ pythonCyberSec30days/
 
 ```bash
 # Clone the repo
-git clone https://github.com/viepaix/pythonCyberSec30days.git
-cd pythonCyberSec30days
+git clone https://github.com/viepaix/Cybersecurity-30-Days-Python
+cd Cybersecurity-30-Days-Python
 
 # (Optional) create a virtual environment
 python -m venv venv
